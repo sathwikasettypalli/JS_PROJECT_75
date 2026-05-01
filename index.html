@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>QUICK BITE</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h1>🍳QUICK BITE </h1>
+
+
+<div class="category-buttons">
+<button onclick="showCategory('breakfast')">🍳 Breakfast</button>
+<button onclick="showCategory('lunch')">🍛 Lunch</button>
+<button onclick="showCategory('dinner')">🌙 Dinner</button>
+</div>
+
+
+<div class="search">
+
+<input type="file" id="imageInput" style="display:none" onchange="detectDish()">
+
+<input id="searchInput" placeholder="Search recipe"onkeyup="searchDish()">
+
+<button onclick="searchRecipe()">Search</button>
+
+<button onclick="voiceSearch()">🎤VoiceSearch</button>
+
+
+<button onclick="document.getElementById('imageInput').click()">📷Upload Image</button>
+
+<button>
+<a href="favorites.html">❤️ Favorites</a>
+</button>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<div id="results"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet"></script>
+
+<script src="js/main.js"></script>
+<script src="js/favorites.js"></script>
+
+</body>
+</html>

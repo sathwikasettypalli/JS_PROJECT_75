@@ -1,0 +1,189 @@
+body{
+font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-seri;
+margin:0;
+background:darkkhaki;
+}
+
+h1{
+background:burlywood;
+color:brown;
+padding:24px;
+text-align:center;
+margin:0;
+letter-spacing:2px;
+font-size:34px;
+box-shadow:0 5px 15px brown;
+}
+
+.search{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:15px;
+padding:30px;
+flex-wrap:wrap;
+background:cadetblue;
+box-shadow:0 4px 12px darkslategray;
+}
+
+
+input{
+padding:12px;
+width:260px;
+border-radius:10px;
+border:1px solid dodgerblue;
+font-size:14px;
+}
+
+input:focus{
+outline:none;
+border-color:green;
+box-shadow:0 0 6px darkseagreen;
+}
+
+
+
+button{
+padding:11px 18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:600;
+color:blueviolet;
+transition:0.3s;
+}
+
+
+
+button:nth-child(2){
+background:lightpink;
+}
+
+
+button:nth-child(3){
+background:rosybrown;
+}
+
+
+button:nth-child(5){
+background:lightpink;
+}
+
+
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 6px 15px darkorange;
+}
+
+
+
+#results{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+padding:25px;
+}
+
+
+
+.card{
+background:lemonchiffon;
+border-radius:16px;
+box-shadow:0 10px 25px black;
+padding:15px;
+transition:0.3s;
+}
+
+
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px crimson;
+}
+
+
+
+.card img{
+width:100%;
+border-radius:12px;
+}
+
+
+
+.card h3{
+color:purple;
+margin-top:10px;
+}
+
+
+pre{
+background:#f9f9f9;
+padding:10px;
+border-radius:6px;
+white-space:pre-wrap;
+border-left:4px solid fuchsia;
+}
+
+
+.card p{
+font-size:14px;
+line-height:1.6;
+}
+
+ 
+
+.card button{
+margin-top:10px;
+background:greenyellow;
+}
+
+
+a{
+text-decoration:none;
+background:forestgreen;
+color:burlywood;
+padding:10px 16px;
+border-radius:8px;
+font-weight:600;
+}
+
+
+
+@media(max-width:600px){
+
+.search{
+flex-direction:column;
+}
+
+input{
+width:90%;
+}
+
+} 
+
+.category-buttons{
+text-align:center;
+margin:20px;
+}
+
+.category-buttons button{
+padding:10px 20px;
+margin:5px;
+border:none;
+border-radius:20px;
+background:darkolivegreen;
+color:black;
+cursor:pointer;
+}
+
+.dish{
+background:thistle;
+padding:15px;
+margin:10px;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+
